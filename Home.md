@@ -11,7 +11,7 @@ JOAO VINICIUS MOTA SILVA - 516837
 JOSE EMANOEL ALVES MADUREIRA - 427833
 
 
-Plataforma de hospedagem.
+Plataforma de hospedagem (Booking) .
 
 Área de negócio: Hotelaria e Turismo.
 
