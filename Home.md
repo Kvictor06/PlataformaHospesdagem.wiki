@@ -18,3 +18,5 @@ Plataforma de hospedagem (Booking) .
 Problema a ser resolvido: Automatização de processos de reservas de quarto, agilizando as operações de experiência do hóspede.
 
 Público alvo: Hotéis e viajantes que procuram fazer reservas de acomodação de maneira eficiente.
+
+
