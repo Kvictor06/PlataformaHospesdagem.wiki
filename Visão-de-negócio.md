@@ -13,5 +13,3 @@ O nosso objetivo é revolucionar a indústria hoteleira, simplificando e aprimor
 - **Liderança e Reconhecimento:** A ambição é ser líder na automação de reservas hoteleiras, estabelecendo um padrão de excelência na indústria.
 
 - **Benefícios Mútuos:** O software beneficia tanto os hotéis quanto os hóspedes, criando uma situação de ganha-ganha.
-
-Esta visão de negócio orientará todas as decisões e a execução do projeto de software de automação de reservas de quartos de hotel.
